@@ -1,0 +1,45 @@
+[0.006s] Invoking command in '/home/jayesh/orb_slam3_ros2_ws/build/orbslam3': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jayesh/orb_slam3_ros2_ws/src/orbslam3_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jayesh/orb_slam3_ros2_ws/install/orbslam3
+[0.113s] -- The C compiler identification is GNU 11.4.0
+[0.208s] -- The CXX compiler identification is GNU 11.4.0
+[0.218s] -- Detecting C compiler ABI info
+[0.324s] -- Detecting C compiler ABI info - done
+[0.333s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.334s] -- Detecting C compile features
+[0.335s] -- Detecting C compile features - done
+[0.339s] -- Detecting CXX compiler ABI info
+[0.443s] -- Detecting CXX compiler ABI info - done
+[0.450s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.450s] -- Detecting CXX compile features
+[0.450s] -- Detecting CXX compile features - done
+[0.458s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.878s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.930s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.953s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.984s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.987s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.994s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.003s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.014s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.044s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.046s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.132s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.160s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.188s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.204s] -- Looking for pthread.h
+[1.296s] -- Looking for pthread.h - found
+[1.297s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.387s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.388s] -- Found Threads: TRUE  
+[1.483s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.529s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.538s] -- Found message_filters: 4.3.7 (/opt/ros/humble/share/message_filters/cmake)
+[1.552s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL 
+[1.553s] -- Found OpenCV: /usr (found version "4.5.4") found components: core imgproc calib3d features2d videoio highgui imgcodecs 
+[1.553s] [31mCMake Error at CMakeLists.txt:43 (message):
+[1.553s]   ORB_SLAM3 not found at /home/jayesh/ORB_SLAM3.  Please clone ORB_SLAM3
+[1.553s]   first.
+[1.553s] 
+[1.553s] [0m
+[1.553s] -- Configuring incomplete, errors occurred!
+[1.553s] See also "/home/jayesh/orb_slam3_ros2_ws/build/orbslam3/CMakeFiles/CMakeOutput.log".
+[1.559s] Invoked command in '/home/jayesh/orb_slam3_ros2_ws/build/orbslam3' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jayesh/orb_slam3_ros2_ws/src/orbslam3_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jayesh/orb_slam3_ros2_ws/install/orbslam3

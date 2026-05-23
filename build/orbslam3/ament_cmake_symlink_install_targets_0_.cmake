@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/jayesh/orb_slam3_ros2_ws/build/orbslam3/mono" "/home/jayesh/orb_slam3_ros2_ws/build/orbslam3/rgbd" "/home/jayesh/orb_slam3_ros2_ws/build/orbslam3/stereo" "/home/jayesh/orb_slam3_ros2_ws/build/orbslam3/stereo-inertial" "TARGETS" "mono" "rgbd" "stereo" "stereo-inertial" "DESTINATION" "lib/orbslam3")

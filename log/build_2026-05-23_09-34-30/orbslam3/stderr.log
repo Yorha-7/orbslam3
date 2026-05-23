@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:43 (message):
+  ORB_SLAM3 not found at /home/jayesh/ORB_SLAM3.  Please clone ORB_SLAM3
+  first.
+
+[0m
